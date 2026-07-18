@@ -9,10 +9,10 @@
     "default_category": "General",
     "default_series": 1,
     "default_volume": 1,
-    "default_version": 1,
+    "default_default_version": 1,
     "sorting": "Title-Series-Volume-Version"
   },
-  "counters": {
+    "counters": {
     "global_ids": {},
     "edit_id": 0,
     "generated_id": 0,
@@ -23,85 +23,5 @@
   "generated_templates": [],
   "audit_reports": [],
   "history": [],
-  "relationships": [],
-  "_schemas": {
-    "common_fields": {
-      "object_type": "",
-      "id": "",
-      "status": "",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false
-    },
-    "official_template": {
-      "object_type": "official",
-      "id": "A-01",
-      "status": "Official",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false,
-      "title": "",
-      "category": "General",
-      "series": 1,
-      "volume": 1,
-      "active_version": 1,
-      "versions": [
-        {
-          "version": 1,
-          "description": "",
-          "template": ""
-        }
-      ]
-    },
-    "draft_template": {
-      "object_type": "draft",
-      "id": "ED-01",
-      "status": "Draft",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false,
-      "source_template": "",
-      "template": ""
-    },
-    "generated_template": {
-      "object_type": "generated",
-      "id": "GT-01",
-      "status": "Generated",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false,
-      "template": ""
-    },
-    "audit_report": {
-      "object_type": "audit",
-      "id": "AU-01",
-      "status": "Completed",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false,
-      "target": "",
-      "report": ""
-    },
-    "history_entry": {
-      "timestamp": "",
-      "command": "",
-      "target": "",
-      "version_from": null,
-      "version_to": null,
-      "summary": "",
-      "changes": [],
-      "result": ""
-    },
-    "relationship": {
-      "object_type": "relationship",
-      "id": "",
-      "status": "Active",
-      "created_at": "",
-      "updated_at": "",
-      "deleted": false,
-      "source": "",
-      "target": "",
-      "relation": ""
-    }
-  }
+  "relationships": []
 }
