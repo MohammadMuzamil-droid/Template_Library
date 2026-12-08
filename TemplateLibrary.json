@@ -9,10 +9,10 @@
     "default_category": "General",
     "default_series": 1,
     "default_volume": 1,
-    "default_default_version": 1,
+    "default_version": 1,
     "sorting": "Title-Series-Volume-Version"
   },
-    "counters": {
+  "counters": {
     "global_ids": {},
     "edit_id": 0,
     "generated_id": 0,
