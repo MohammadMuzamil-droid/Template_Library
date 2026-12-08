@@ -26,3 +26,7 @@ The record schemas are not defined anywhere in the repo. Infer any field convent
 - Preserve the JSON structure and key names exactly. Other tools may depend on them.
 - Keep the file valid JSON after every edit. Check it with a parser (for example `python3 -m json.tool TemplateLibrary.json > /dev/null`) before committing.
 - Update `counters` when you add records that use them, and update `metadata.updated_at` if you are maintaining it.
+
+## Code conventions
+
+- Always use named exports. Never use default exports.
